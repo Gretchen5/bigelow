@@ -1,0 +1,24 @@
+.menu-link {
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.footer-sm-links img {
+    &:hover {
+       opacity: 50%; 
+    } 
+}
+
+.logo a, .footer-link {
+    text-decoration: none;
+    color: #fff;
+    &:visited {
+      color: #fff;
+    }
+    &:hover {
+      text-decoration: underline;
+      color: #fff;
+    }
+  
+  }

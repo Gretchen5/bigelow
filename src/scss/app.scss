@@ -1,0 +1,40 @@
+
+@import "theme";
+
+$primary: #445526;
+$secondary: #B6A85A;
+$tertiary: #887301;
+$basic: #707070;
+$white: #fff;
+
+// Responsive Variables
+$extraBig-device: "only screen and (min-width: 1600px)";
+$laptop-device: "only screen and (min-width: 1200px) and (max-width: 1599px)";
+$desktop-device: "only screen and (min-width: 992px) and (max-width: 1199px)";
+$tablet-device: "only screen and (min-width: 768px) and (max-width: 991px)";
+$large-mobile: "only screen and (max-width: 767px)";
+$small-mobile: "@media screen and (max-width: 575px)";
+$extra-small-mobile: "only screen and (max-width: 479px)";
+
+// Default Transition
+$transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
+
+@import '~bootstrap/dist/css/bootstrap.css';
+
+// ZB Styles
+@import "header";
+@import "buttons";
+@import "general-styles";
+@import "footer";
+@import "index";
+
+@import "components/masthead";
+@import "components/service-cards";
+@import "components/content-image-block";
+@import "components/video-modal";
+@import "components/short-cta";
+@import "components/portfolio";
+@import "components/forms";
+
+
+
